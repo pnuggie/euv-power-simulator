@@ -114,14 +114,6 @@ In real EUV machines, mirrors use multilayer coatings made from alternating moly
 
 If every mirror in a real machine behaved exactly like the mirrors in this simple program, that would be suspicious, even if very satisfying. Please take it up with the engineers. I am not strong enough for that level of mathematics, yet.
 
-## The file name is inappropriate.
-
-Ugh, *sorry*.
-
-## Why did you import Matplotlib as `poop` instead of `plt`?
-
-It works. `plt` is the conventional alias, and I'd probably use it in a more formal project. This is not a formal project.
-
 ## What's coming in the future?
 
 Hopefully:
@@ -133,3 +125,11 @@ Hopefully:
 - Pretty colours
 - A Tkinter interface instead of a command-line interface
 - ~~A job~~
+
+## Why did you import Matplotlib as...that...?
+
+It works. `plt` is the conventional alias, and I'd probably use it in a more formal project. This is not a formal project. I *am* proud of it though...
+
+## The file name is inappropriate.
+
+Ugh, *sorry*.
