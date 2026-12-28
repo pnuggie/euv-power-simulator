@@ -43,20 +43,81 @@ for mirror in range(noofmirrors):
 
 # get final answer
 result = euvpowerlist[-1] 
+percentageloss = ((euvpower - result) / euvpower) * 100 # this is a nice new addition
 
 print(f"{result:.6f} watts is the total EUV output. yay!")
 
-# create the graph
-poop.plot(noofmirrorslist, euvpowerlist, marker="p")
-poop.xlabel("number of mirrors")
-poop.ylabel("remaining EUV power (W)")
-poop.title("overall euv powerloss through mirrors")
-poop.grid(False)
-poop.text( 
-    0.10, 0.95, 
+# tbh, ill be so fr, i have NO clue (little clue) abt making the graph all pretty and whatevered. so i did have to chat bibity my way trhough it :(
+# however, do not be sad, as the actual calculation above was all me! so the actual main bulk of the program was done by me, unaffected by da bibity
+
+# create the graph...theyre emo now!!
+poop.style.use("dark_background")
+fig, ax = poop.subplots(figsize=(10, 6))
+
+# ow my eyes this is too much dark mode
+fig.patch.set_facecolor("#000000")
+ax.set_facecolor("#000000")
+
+# I WANT PURPLE 
+ax.plot(
+    noofmirrorslist,
+    euvpowerlist,
+    marker="*",
+    color="#E100FF", # graph line colour
+    markerfacecolor="#000000",
+    markeredgecolor="#FFFFFF",
+    linewidth=2.5,
+    markersize=12
+)
+
+# axis labels
+ax.set_xlabel("number of mirrors", color="#D580FF")
+ax.set_ylabel("remaining EUV power (W)", color="#D580FF")
+
+# title
+ax.set_title(
+    "overall EUV powerloss through mirrors",
+    color="#E100FF"
+)
+
+# grid!!: itty bitty porpol
+ax.grid(True, color="#7400A8", alpha=0.65)
+
+# make the numbers on the axes purple too
+ax.tick_params(colors="#D580FF")
+
+# make the borders of the graph purple
+for spine in ax.spines.values():
+    spine.set_color("#BF00FF")
+
+# final output annotation
+ax.text(
+    0.40, 0.95,
     f"{result:.6f} watts is the total EUV output after everything. yay!",
-    transform=poop.gca().transAxes,
-    verticalalignment="top"
+    transform=ax.transAxes,
+    verticalalignment="top",
+    color="#FFFFFF",
+    fontsize=10,
+    bbox=dict(
+        facecolor="#16001F",
+        edgecolor="#BF00FF",
+        boxstyle="square"
+    )
+)
+
+# percentage loss annotation
+ax.text(
+    0.65, 0.90,
+    f"total EUV power loss: {percentageloss:.2f}%",
+    transform=ax.transAxes,
+    verticalalignment="top",
+    color="#FFFFFF",
+    fontsize=10,
+    bbox=dict(
+        facecolor="#16001F",
+        edgecolor="#BF00FF",
+        boxstyle="square"
+    )
 )
 
 poop.show()
