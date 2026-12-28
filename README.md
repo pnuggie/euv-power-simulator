@@ -13,7 +13,7 @@ I also really like EUV lithography. I've created an unfinished personal wiki on 
 - Accept three inputs: starting EUV power, mirror reflectivity, and number of mirrors.
 - Validate inputs and reject invalid values.
 - Calculate the remaining power after each successive mirror.
-- Display the power reduction as a graph using Matplotlib.
+- Display the power reduction as a graph using Matplotlib (with a percentage loss note as well).
 
 Yay!
 
@@ -21,14 +21,15 @@ Yay!
 
 It working:
 
-<img width="494" height="468" alt="image" src="https://github.com/user-attachments/assets/cf4f8e8b-7d3f-45cc-8148-20a41838f93f" />
+<img width="814" height="507" alt="image" src="https://github.com/user-attachments/assets/1bed3b46-0e6e-4ee1-9212-3a37787caec2" />
 
+Update: it's *emo* now. And has a percentage loss calculator. And nicer boxes.
 
 Versus it not working:
 
 <img width="782" height="56" alt="image" src="https://github.com/user-attachments/assets/661a17d1-d622-4199-9254-a6784c95c6b3" />
 
-All inputs have a text error. This is one example.
+All inputs have an error message for non-numeric text. This is one example.
 
 <img width="840" height="41" alt="image" src="https://github.com/user-attachments/assets/17e4c7a1-a674-4170-87a2-27c60ba1799c" />
 
@@ -118,12 +119,11 @@ If every mirror in a real machine behaved exactly like the mirrors in this simpl
 
 Hopefully:
 
-- Interactive sliders
-- Different reflectivities for individual mirrors
-- More calculation options
-- A better-looking graph
-- Pretty colours
-- A Tkinter interface instead of a command-line interface
+- Individual mirror reflectivity values.
+- More detailed optical loss calculations.
+- Interactive sliders.
+- Tkinter interface.
+- Additional graph customisation.
 - ~~A job~~
 
 ## Why did you import Matplotlib as...that...?
