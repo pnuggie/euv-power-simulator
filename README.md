@@ -19,13 +19,13 @@ Yay!
 
 ## Images
 
-It working:
+### It working:
 
 <img width="543" height="338" alt="image" src="https://github.com/user-attachments/assets/1bed3b46-0e6e-4ee1-9212-3a37787caec2" />
 
 Update: it's *emo* now. And has a percentage loss calculator. And nicer boxes.
 
-Versus it not working:
+### Versus it not working:
 
 <img width="782" height="56" alt="image" src="https://github.com/user-attachments/assets/661a17d1-d622-4199-9254-a6784c95c6b3" />
 
