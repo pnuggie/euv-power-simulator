@@ -21,7 +21,7 @@ Yay!
 
 It working:
 
-<img width="814" height="507" alt="image" src="https://github.com/user-attachments/assets/1bed3b46-0e6e-4ee1-9212-3a37787caec2" />
+<img width="543" height="338" alt="image" src="https://github.com/user-attachments/assets/1bed3b46-0e6e-4ee1-9212-3a37787caec2" />
 
 Update: it's *emo* now. And has a percentage loss calculator. And nicer boxes.
 
