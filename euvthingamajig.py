@@ -47,8 +47,13 @@ percentageloss = ((euvpower - result) / euvpower) * 100 # this is a nice new add
 
 print(f"{result:.6f} watts is the total EUV output. yay!")
 
-# tbh, ill be so fr, i have NO clue (little clue) abt making the graph all pretty and whatevered. so i did have to chat bibity my way trhough it :(
-# however, do not be sad, as the actual calculation above was all me! so the actual main bulk of the program was done by me, unaffected by da bibity
+# tbh, ill be so fr, i have NO clue (little clue) about making
+# graphs all pretty and whatevered. so i did have to chat bibity
+# my way through that part :(
+
+# however, do not be sad, as the actual calculations above
+# were all me! the main bulk of the program was written by me,
+# unaffected by da bibity.
 
 # create the graph...theyre emo now!!
 poop.style.use("dark_background")
